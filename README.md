@@ -21,3 +21,4 @@ We evaluated the models using MAE, MSE, RMSE, and R² Score.
 Random Forest Regressor achieved the best performance among the three tested models, with the highest R² score (0.8800) and the lowest MAE and RMSE.
 
 Therefore, Random Forest was selected as the best-performing model for this project.
+# Medical_Insurance_cost_Prediction
